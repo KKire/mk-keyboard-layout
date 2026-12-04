@@ -34,7 +34,7 @@
 | 🔧 Поправено | `Ctrl+Z` (Undo) сега работи како што се очекува |
 | ↩️ Вратено | `` ` `` и `~` на копчето над `Tab`, лево од `1` |
 | ↩️ Вратено | `_` (долна црта) на `Shift+-` |
-| ↩️ Вратено | `\` и `\|` на копчето десно од левиот `Shift` (каде што претходно беше `Ѐ`) |
+| ↩️ Вратено | `\` и <code>&vert;</code> на копчето десно од левиот `Shift` (каде што претходно беше `Ѐ`) |
 
 > Копчето десно од левиот `Shift` ретко го има на тастатурите во Македонија.
 
@@ -145,7 +145,7 @@ A modification of the default Macedonian layout in Microsoft Windows.
 | 🔧 Fixed | `Ctrl+Z` (Undo) now works as expected |
 | ↩️ Restored | `` ` `` and `~` on the key above `Tab`, left of `1` |
 | ↩️ Restored | `_` (underscore) on `Shift+-` |
-| ↩️ Restored | `\` and `\|` on the key right of the left `Shift` (where `Ѐ` used to be) |
+| ↩️ Restored | `\` and <code>&vert;</code> on the key right of the left `Shift` (where `Ѐ` used to be) |
 
 > The key right of the left `Shift` is rare on keyboards in Macedonia.
 
